@@ -115,7 +115,7 @@ pytest -q
 
 ## Want this trained on your business?
 
-**[AI Xperts Hub](https://aixpertshub.com)** builds custom AI chatbots, AI agents and automation for companies worldwide. We set up the knowledge base, match your brand, connect WhatsApp and your helpdesk, and host it for you.
+**[AI Xperts Hub](https://aixpertshub.com)** is a video production studio for brands and agencies (AI video ads, motion graphics, product films and editing) with an AI automation team that builds systems like this one. We set up the knowledge base, match your brand, connect WhatsApp and your helpdesk, and host it for you.
 
 **[Get in touch at aixpertshub.com](https://aixpertshub.com)**
 
